@@ -9,7 +9,7 @@ const incoming_only_width = 180;
 const outgoing_only = handler.is_outgoing_only();
 const incoming_only = handler.is_incoming_only();
 const disable_installation = handler.is_disable_installation();
-const disable_account = handler.is_disable_account();
+const disable_account = true;
 const disable_settings = handler.is_disable_settings();
 const is_custom_client = handler.is_custom_client();
 const disable_ab = handler.is_disable_ab();
@@ -602,11 +602,12 @@ class MyIdMenu: Reactor.Component {
         msgbox("custom-nocancel-nook-hasclose", translate("About") + " " + name, "<div style='line-height: 2em'> \
             <div>Version: " + handler.get_version() + " \
             <div>Fingerprint: " + handler.get_fingerprint() + " \
-            <div .link .custom-event url='https://rustdesk.com/privacy.html'>" + translate("Privacy Statement") + "</div> \
-            <div .link .custom-event url='https://rustdesk.com'>" + translate("Website") + "</div> \
-	    <div style='background: #2c8cff; color: white; padding: 1em; margin-top: 1em;'>Copyright &copy; 2026 Purslane Tech Pte. Ltd.\
+            <div .link .custom-event url='https://www.braelink.co.uk/'>" + translate("Privacy Statement") + ": available on website</div> \
+            <div .link .custom-event url='https://www.braelink.co.uk/'>" + translate("Website") + "</div> \
+	    <div style='background: #2C8F46; color: white; padding: 1em; margin-top: 1em;'>Copyright &copy; 2026 Brae Link Systems Ltd.\
+            <br />Based on RustDesk software, Copyright &copy; 2026 Purslane Tech Pte. Ltd., licensed under AGPL-3.0\
             <br />" + handler.get_license() + " \
-            <p style='font-weight: bold'>" + translate("Slogan_tip") + "</p>\
+            <p style='font-weight: bold'>Software grows and branches out!</p>\
             </div>\
         </div>", "", function(el) {
             if (el && el.attributes) {
